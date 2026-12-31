@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC 27 - 3D Football</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+<div id="ui">
+  <h1>⚽ FC 27</h1>
+  <div id="score">YOU 0 - 0 CPU</div>
+  <div id="coins">🪙 1000</div>
+  <select id="mode">
+    <option value="kickoff">Kickoff</option>
+    <option value="penalty">Penalty Shootout</option>
+    <option value="golden">Golden Goal</option>
+  </select>
+  <select id="stadium">
+    <option value="0x00ff88">Neon Arena</option>
+    <option value="0x228B22">Classic Stadium</option>
+    <option value="0x1a1a4e">Night City Dome</option>
+  </select>
+  <button onclick="startGame()">▶ PLAY</button>
+  <button onclick="openTeam()">👥 MY TEAM</button>
+</div>
+
+<div id="teamPanel" class="hidden">
+  <h2>Team Building</h2>
+  <p>Click player to buy. Better player = faster + stronger shot</p>
+  <div id="players"></div>
+  <button onclick="closeTeam()">Close</button>
+</div>
+
+<div id="msg"></div>
+<canvas id="game"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
